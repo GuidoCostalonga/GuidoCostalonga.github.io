@@ -51,3 +51,9 @@ studio di studenti con DSA (disturbi specifici dell'apprendimento) e per i tutor
 sorgenti, prove e documentazione stanno nella cartella `studio-insieme/` del repository
 `GuidoCostalonga/Servizio`. La pagina è volutamente **non indicizzata**. Dettagli in
 `studio-insieme/LEGGIMI.md`.
+
+In `cosmic-colony/` c'è la copia pubblicata di **Cosmic Colony**, il rompicapo spaziale di blocchi
+e unioni con 200 livelli, servita su [costalonga.org/cosmic-colony](https://costalonga.org/cosmic-colony/).
+Sono solo i file del gioco: sorgenti, prove, contenitore Android e APK stanno nella cartella
+`cosmic-colony/` del repository `GuidoCostalonga/Servizio`. La pagina è volutamente **non indicizzata**:
+ha il meta tag `noindex, nofollow`, non sta in `sitemap.xml` e non è collegata da nessuna pagina del sito.
