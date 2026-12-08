@@ -45,6 +45,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://costalonga.org/planner/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://costalonga.org/pordenone-wars/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
